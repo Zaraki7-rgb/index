@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: #fff;
+        text-align: center;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 3rem;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        margin-top: 10px;
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        background: #fff;
+        color: #ff4b5c;
+        border-radius: 25px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff4b5c;
+        color: white;
+    }
+
+    /* Gallery */
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        border-radius: 15px;
+        transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+        transform: scale(1.05);
+    }
+
+    /* Video Section */
+    .videos {
+        padding: 20px;
+    }
+
+    video {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 15px;
+        margin: 10px;
+    }
+
+    /* Popup Message */
+    .popup {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        color: #ff4b5c;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .popup button {
+        margin-top: 10px;
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    /* Responsive */
+    @media(max-width: 600px) {
+        h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎂 Happy Birthday My Love ❤️</h1>
+    <p>You make my world brighter every day 💖</p>
+    <button class="btn" onclick="showMessage()">Click for Surprise 🎁</button>
+</header>
+
+<!-- Image Gallery -->
+<section class="gallery">
+    <img src="D:\Sublime Text\Web Tech\images\IMG-20240122-WA0031.jpg" alt="Memory 1">
+    <img src="D:\Sublime Text\Web Tech\images\1000159261.jpg" alt="Memory 2">
+    <img src="D:\Sublime Text\Web Tech\images\2025-12-24 at 4.47.16 PM.jpeg" alt="Memory 3">
+    <img src="D:\Sublime Text\Web Tech\images\IMG_20240125_220513.jpg" alt="Memory 4">
+</section>
+
+<!-- Video Section -->
+<section class="videos">
+    <h2>🎥 Our Memories</h2>
+    <video controls>
+        <source src="D:\Sublime Text\Web Tech\images\VID_20250714_010823_319.mp4" type="video/mp4">
+    </video>
+    <video controls>
+        <source src="D:\Sublime Text\Web Tech\images\video_20250607_124907.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <h2>💖 I Love You 💖</h2>
+    <p>You are the most special person in my life.  
+    I’m so lucky to have you 💕</p>
+    <button class="btn" onclick="closeMessage()">Close</button>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("popup").style.display = "block";
+}
+
+function closeMessage() {
+    document.getElementById("popup").style.display = "none";
+}
+
+
+</script>
+
+
+</script>
+
+</body>
+</html>
